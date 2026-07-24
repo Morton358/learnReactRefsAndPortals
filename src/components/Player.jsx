@@ -6,6 +6,7 @@ export default function Player() {
   const nameInputRef = useRef();
   const handleSetName = () => {
     setName(nameInputRef.current.value);
+    nameInputRef.current.value = "";
   };
   return (
     <section id="player">
